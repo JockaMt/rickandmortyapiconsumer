@@ -1,0 +1,36 @@
+.characterImage {
+    height: 10rem;
+}
+
+.characterName {
+    font-size: 2em;
+    background-color: var(--background-color);
+}   
+
+.characterContainer {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 3rem;
+    gap: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.characterLink {
+    color: #49505f;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.characterLink:hover {
+    text-decoration: underline;
+}
+
+.characterDetails {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
