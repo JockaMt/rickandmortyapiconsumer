@@ -1,5 +1,10 @@
 .characterImage {
+    width: 10rem;
     height: 10rem;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    background: #f3f3f3; /* placeholder quando imagem não carrega */
 }
 
 .characterName {
@@ -13,10 +18,64 @@
     flex-direction: row;
     align-items: center;
     border-radius: 8px;
-    overflow: hidden;
+    overflow: visible;
     margin-top: 3rem;
     gap: 1rem;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.episodesSection {
+    width: 100%;
+    text-align: left;
+    margin-top: 1rem;
+    background: transparent;
+}
+
+.episodeList {
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 0 0;
+}
+
+.episodeItem {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.episodeDate {
+    color: #777;
+    font-size: 0.85rem;
+    margin-left: 6px;
+}
+
+/* Copiado de .card-list-header input (App.css) */
+.episodesFilterInput {
+    padding: 0.5rem;
+    max-width: 300px;
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: #f5f5f5;
+}
+
+.episodesFilterRow {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    align-items: center;
+}
+
+.episodesFilterCount {
+    min-width: 120px;
+    text-align: right;
+}
+
+.episodesHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
 }
 
 .characterLink {

@@ -1,0 +1,74 @@
+.hero {
+    width: 100%;
+    height: 160px;
+    background-image: linear-gradient(48deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.9)), url("/src/assets/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-radius: 8px;
+}
+
+.heroInner {
+    width: 100%;
+    max-width: 1000px;
+    padding: 1rem;
+    color: white;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.9);
+}
+
+.heroTitle {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.heroMeta {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.episodeContainer { display:flex; gap:1.5rem; width:100%; max-width:1000px; margin-top:1.25rem }
+
+.detailsCard {
+    flex: 0 0 280px;
+    text-align: start;
+    background: white;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 84px;
+}
+
+.sectionTitle { margin-top:0; margin-bottom:0.5rem }
+
+.detailsHeader { display:flex; align-items:center; justify-content:space-between }
+.copyBtn { background: transparent; border:1px solid rgba(0,0,0,0.08); padding:6px 10px; border-radius:6px; cursor:pointer }
+
+.badgesRow { display:flex; gap:0.5rem; flex-wrap:wrap; margin:0.5rem 0 0.75rem 0 }
+.badge { background:#f2f6ff; color:#134; padding:6px 8px; border-radius:999px; font-size:0.85rem }
+
+.previewLabel { margin-top:0.5rem; margin-bottom:0.5rem; color:#444; font-weight:600 }
+.previewAvatars { display:flex; gap:8px; list-style:none; padding:0; margin:0 0 0.75rem 0; align-items:center }
+.previewAvatar { width:40px; height:40px; border-radius:8px; object-fit:cover; box-shadow:0 6px 12px rgba(0,0,0,0.06) }
+.noPreview { color:#777; font-size:0.9rem }
+.metaSmall { font-size:0.85rem; color:#666; margin-top:0.5rem }
+
+.charactersSection { flex:1 1 auto }
+.characterSearch { display:flex; justify-content:flex-end; margin-bottom:1rem }
+.characterSearchInput { padding:0.6rem; max-width:320px; width:100%; border-radius:8px; border:none; outline:none; background-color:#f5f5f5 }
+
+.characterGrid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr; gap: 12px; }
+.charCardWrapper { list-style: none; box-sizing: border-box; }
+.charCard { display: flex; gap: 12px; align-items: center; padding: 12px; border-radius: 8px; box-shadow: 0 6px 12px rgba(0,0,0,0.06); background: white; transition: transform 0.12s ease, box-shadow 0.12s ease; width: 100%; }
+.charCard:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,0.12); }
+.charAvatar { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; }
+.charInfo { display: flex; flex-direction: column; align-items: flex-start; }
+.charName { font-weight: 700; }
+.charMeta { font-size: 0.85rem; color: #777; }
+
+@media (min-width: 700px) {
+    .characterGrid { grid-template-columns: repeat(2, 1fr); }
+}
